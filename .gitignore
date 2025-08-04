@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pkl
+*.sqlite3
+.env
+.venv/
+venv/
+data/
+models/
+.ipynb_checkpoints/
+.DS_Store
